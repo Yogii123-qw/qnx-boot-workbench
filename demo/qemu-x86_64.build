@@ -1,0 +1,24 @@
+# QNX Boot Workbench generated buildfile
+# Target: QNX 8.0 on QEMU (x86_64)
+# Build with: mkifs -v x86_64.build x86_64.ifs
+# Replace the placeholder host paths below with real files from your
+# QNX SDP install before building.
+
+[virtual=x86_64,raw] .bootstrap = {
+    startup-x86_64
+    PATH=/proc/boot:/bin:/usr/bin:/sbin:/usr/sbin LD_LIBRARY_PATH=/proc/boot:/lib:/usr/lib:/lib/dll procnto
+}
+
+[+script] .script = {
+    display_msg "QNX Boot Workbench image starting"
+    reopen /dev/console
+    waitfor /dev/console 10
+    display_msg "Console ready"
+}
+
+[type=link] /tmp=/dev/shmem
+[type=link] /dev/console=/dev/ser1
+
+# Placeholder: point these at real host files before building.
+# /bin/sh=${QNX_TARGET}/x86_64/bin/sh
+# /bin/ls=${QNX_TARGET}/x86_64/bin/ls
