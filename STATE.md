@@ -4,9 +4,10 @@ Last updated: 2026-11-26, 21:30 WIB.
 
 ## Status
 
-Build complete. All 55 tests pass, clippy clean (0 warnings), `cargo fmt`
-clean, release build works. Repo ready to push; Devpost submission NOT
-done (needs the maintainer).
+Build complete and pushed. All 56 tests pass, clippy clean (0 warnings),
+`cargo fmt` clean, release build works. Public repo live at
+https://github.com/Yogii123-qw/qnx-boot-workbench (commit e07629f).
+Devpost submission NOT done (needs the maintainer).
 
 ## What is built
 
@@ -25,7 +26,7 @@ done (needs the maintainer).
 
 ## Verification log
 
-- `cargo test`: 55 passed (28 audit, 18 buildfile, 5 extract, 4 CLI).
+- `cargo test`: 56 passed (28 audit, 18 buildfile, 5 extract, 5 CLI).
 - `cargo clippy --all-targets`: 0 warnings.
 - `cargo fmt --check`: clean.
 - Live run of the release binary: inspect, audit (good 0 findings,
